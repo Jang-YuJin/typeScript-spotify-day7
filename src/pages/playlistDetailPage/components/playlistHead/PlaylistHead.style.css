@@ -1,0 +1,64 @@
+.playlistHeadContainer{
+    background-color: black;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.playlistHeadImg{
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.playlistHeadNoImg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.playlistHeadinfoContainer{
+    display: flex;
+}
+
+.playlistHeadLogoImg{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+.playlistHeadName{
+    font-size: 2rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-block;
+    align-self: flex-start;
+    margin: 10px 0;
+}
+
+.playlistHeadName:hover{
+    background-color: rgba(30, 215, 96, 0.1);
+    border-radius: 20px;
+}
+
+.playlistInfoContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+.dot{
+    margin: 0 10px;
+}
+
+@media (max-width: 900px){
+    .playlistHeadName{
+        font-size: 1rem;
+    }
+}
